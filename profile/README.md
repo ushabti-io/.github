@@ -17,6 +17,7 @@ and is built so a person can check what it did.
 | [systemone-gateway](https://github.com/ushabti-io/systemone-gateway) | One local endpoint for decision models. | `0.1.0` |
 | [writ](https://github.com/ushabti-io/writ) | Writes the docs a coding agent works from, then reviews its work against them. | Pre-release; Stage 0 in progress |
 | [ammit](https://github.com/ushabti-io/ammit) | Pull request review with a model that runs on your own machine. | `0.1.0` |
+| [deben](https://github.com/ushabti-io/deben) | Benchmarks local models on your own tasks before they get real work. | Pre-release |
 | sigil | Stream Deck plugins for your dev environment, cloud and AI agents. | Coming soon |
 
 ## How we build
