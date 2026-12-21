@@ -30,4 +30,4 @@ and is built so a person can check what it did.
 ## Contact
 
 - Website: [ushabti.io](https://ushabti.io)
-- Contract work: [edkarlsson.github.io](https://edkarlsson.github.io/)
+- Fun project ideas: [ushabti.io/ideas](https://ushabti.io/ideas/)
